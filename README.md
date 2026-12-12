@@ -118,13 +118,18 @@ No test touches the network: Alpaca clients are mocked, and the feed and clock a
 | Metric | Value |
 |---|---|
 | Days run | N/A (simulated, 5,000 steps; not live) |
-| Fills | 2,064 |
-| Fill rate | [run metrics.py] |
-| Markout (1 s / 10 s / 60 s) | [run metrics.py] (steps, not seconds, in the simulator) |
-| Gross PnL / fees / net PnL | 13.7492 / 0.0000 / 13.7492 USD |
-| Max drawdown | [run metrics.py] |
-| Sharpe (annualized) | Not reported (steps are not real minutes yet) |
-| PnL by volatility regime | [run metrics.py] |
+| Quotes posted | 10,000 (bid and ask sides) |
+| Fills | 2,064 (buys 1,031, sells 1,033) |
+| Fill rate | 20.64% |
+| Markout (1 / 10 / 60 steps) | +6.53 / +6.67 / +7.09 USD/BTC (see note below) |
+| Gross PnL / fees / net PnL | 13.7492 / 0.0000 / 13.7492 USD (realized 13.7355, unrealized 0.0137) |
+| Max drawdown | 0.1280 USD |
+| Sharpe | Not reported (steps are not yet real time periods) |
+| Mean / max \|inventory\| | 0.0007 BTC / 0.0040 BTC |
+| PnL by volatility regime (sigma terciles) | Low (σ 6.66–7.64): +4.19; Mid (σ 7.64–8.15): +4.99; High (σ 8.15–9.49): +4.57 USD |
+
+Markout is positive by construction in the simulator, because simulated fills do not depend on
+future price moves. It is not evidence of edge. See Limitations.
 
 ## Limitations
 
