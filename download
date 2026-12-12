@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Secrets: never commit real keys
+.env
+
+# Local run artifacts
+*.db
