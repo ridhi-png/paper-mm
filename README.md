@@ -1,4 +1,4 @@
-# paper-mm (https://paper-mm-4f7cmmt5dphpnrryyukklx.streamlit.app/)
+# paper-mm **[Live demo](https://paper-mm-4f7cmmt5dphpnrryyukklx.streamlit.app)**
 
 An inventory-aware market maker for **BTC/USD** built on the Avellaneda-Stoikov (2008) model. It runs
 against a seeded offline simulator or against **Alpaca paper trading only**. It includes risk kill
