@@ -113,20 +113,18 @@ pytest -q
 
 No test touches the network: Alpaca clients are mocked, and the feed and clock are injected.
 
-## Results
-
-[TBD — fill after N days of paper runs]
+## Results (simulated run: 5,000 steps, seed 42)
 
 | Metric | Value |
 |---|---|
-| Days run | [TBD] |
-| Fills | [TBD] |
-| Fill rate | [TBD] |
-| Markout (1 s / 10 s / 60 s) | [TBD] |
-| Gross PnL / fees / net PnL | [TBD] |
-| Max drawdown | [TBD] |
-| Sharpe (annualized) | [TBD] |
-| PnL by volatility regime | [TBD] |
+| Days run | N/A (simulated, 5,000 steps; not live) |
+| Fills | 2,064 |
+| Fill rate | [run metrics.py] |
+| Markout (1 s / 10 s / 60 s) | [run metrics.py] (steps, not seconds, in the simulator) |
+| Gross PnL / fees / net PnL | 13.7492 / 0.0000 / 13.7492 USD |
+| Max drawdown | [run metrics.py] |
+| Sharpe (annualized) | Not reported (steps are not real minutes yet) |
+| PnL by volatility regime | [run metrics.py] |
 
 ## Limitations
 
